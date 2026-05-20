@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+<script defer src="main.js"></script></head>
+<body>
+
+    
+    <div id="app-container">
+        
+        
+        <main class="weather-card">
+            
+            
+            <form id="weather-form">
+                <input type="text" id="location-input" placeholder="Enter a location... (e.g., London)" required>
+                <button type="submit" id="search-btn">Search</button>
+            </form>
+
+            
+            <div id="loading-spinner" class="hidden">Loading...</div>
+
+
+            <div id="weather-info" class="hidden">
+                <h1 id="city-name">City Name</h1>
+                <p id="weather-condition">Condition description</p>
+                
+                <div class="temperature-wrapper">
+                    <span id="temp-value">--</span>
+                  
+                    <button id="toggle-unit-btn" data-unit="celsius">°C</button>
+                </div>
+            </div>
+
+        </main>
+        
+    </div>
+
+</body>
+</html>
