@@ -85,10 +85,10 @@ weatherForm.addEventListener('submit', async (event) => {
     
    
     const gifUrl = await getGiphyUrl(weatherData.condition);
-    
+    console.log("GIF LINK:", gifUrl);
     
     if (gifUrl) {
-      appContainer.style.backgroundImage = `    `;
+      appContainer.style.backgroundImage = `url('${gifUrl}')`;
     }
 
    
